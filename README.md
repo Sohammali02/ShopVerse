@@ -2,16 +2,17 @@
 
 ### ✨ Explore Beyond Shopping.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SHOPVERSE-The%20Universe%20of%20Shopping-7C3AED?style=for-the-badge](https://img.shields.io/badge/SHOPVERSE-The%20Universe%20of%20Shopping-7C3AED?style=for-the-badge)" alt="ShopVerse"/>
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-UNDER%20DEVELOPMENT-06B6D4?style=for-the-badge](https://img.shields.io/badge/STATUS-UNDER%20DEVELOPMENT-06B6D4?style=for-the-badge)" alt="Development Status"/>
-\</p>
+![ShopVerse](https://img.shields.io/badge/SHOPVERSE-The%20Universe%20of%20Shopping-7C3AED?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-UNDER%20DEVELOPMENT-06B6D4?style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-\<h3 align="center">🛍️ One Marketplace. Endless Possibilities. 🚀\</h3>
+**🛍️ One Marketplace. Endless Possibilities. 🚀**
 
-\<p align="center">   A next-generation multi-category e-commerce marketplace combining modern shopping experiences, intelligent product discovery, and the future of AI-powered personalization. \</p>
+A next-generation multi-category e-commerce marketplace combining modern shopping experiences, intelligent product discovery, and the future of AI-powered personalization.
 
-\<p align="center">   \<a href="[https://github.com/Sohammali02/ShopVerse](https://github.com/Sohammali02/ShopVerse)">Repository\</a> •   \<a href="#-features">Features\</a> •   \<a href="#-technology-stack">Tech Stack\</a> •   \<a href="#-getting-started">Installation\</a> •   \<a href="#-roadmap">Roadmap\</a> \</p>
+[Repository](https://github.com/Sohammali02/ShopVerse) • [Features](#-features) • [Technology Stack](#-technology-stack) • [Installation](#-getting-started) • [Roadmap](#-roadmap)
 
 ---
 
@@ -25,22 +26,21 @@ That's the idea behind **ShopVerse**.
 
 ShopVerse is an ambitious multi-category e-commerce platform designed to create a modern, immersive, and intelligent shopping ecosystem.
 
-The project aims to combine elegant user interfaces, seamless shopping functionality, and AI-powered intelligence into one unified marketplace.
-
 Our mission is to make online shopping more personal, interactive, accessible, and enjoyable.
 
 > 🌌 ShopVerse isn't just another shopping website. It's a vision of how the next generation of digital commerce could look.
 
 ---
 
-## ✨ Features & Capabilities
+## ✨ Features
 
 ### 🛍️ Modern Shopping Experience
 
 - Multi-category marketplace experience.
-- Interactive homepage and product discovery.
-- Featured and trending product sections.
-- Product exploration and product detail pages.
+- Interactive homepage.
+- Featured and trending products.
+- Product exploration.
+- Individual product detail pages.
 - Modern and responsive interface.
 
 ### ❤️ Smart Shopping Utilities
@@ -48,7 +48,7 @@ Our mission is to make online shopping more personal, interactive, accessible, a
 - Shopping cart management.
 - Wishlist functionality.
 - Centralized state management.
-- Reusable product components.
+- Reusable React components.
 
 ### 🤖 AI-Powered Intelligence — Planned
 
@@ -58,84 +58,70 @@ Our mission is to make online shopping more personal, interactive, accessible, a
 - User preference analysis.
 - Smart shopping insights.
 
-### 🌐 Future Vision
+### 🌐 Future Capabilities
 
-- Secure authentication and user profiles.
+- Secure authentication.
+- User profiles.
 - Order management and checkout.
-- Scalable backend infrastructure.
 - Advanced search and filtering.
-- Intelligent analytics dashboard.
+- Scalable backend infrastructure.
+- Shopping analytics dashboard.
 
-*Note: Features marked as planned are part of the development roadmap and are not represented as completed functionality.*
+*Note: Planned features are part of the development roadmap and are not yet presented as completed functionality.*
 
 ---
 
 ## 🎨 The ShopVerse Experience
 
-| Experience         | Description                        |
-| :----------------- | :--------------------------------- |
-| 🏠 Home            | Discover the ShopVerse marketplace |
-| 🔎 Explore         | Browse and discover products       |
-| 🛒 Cart            | Manage selected products           |
-| ❤️ Wishlist        | Keep track of favourite products   |
-| 📦 Product Details | Explore individual products        |
-| 🌌 Immersive UI    | Modern visual shopping experience  |
+| Section | Description |
+|---|---|
+| 🏠 Home | Discover the ShopVerse marketplace |
+| 🔎 Explore | Browse and discover products |
+| 🛒 Cart | Manage selected products |
+| ❤️ Wishlist | Save favourite products |
+| 📦 Product Details | Explore individual products |
+| 🌌 Immersive UI | Experience modern visual shopping |
 
 ---
 
 ## 🧰 Technology Stack
 
-ShopVerse uses a modern web development stack, with Python-based backend and AI/ML technologies planned for future integration.
-
 ### 🎨 Frontend
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React"/>
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)" alt="Vite"/>
-&#x20; \<img src="[https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white](https://img.shields.io/badge/CSS-663399?style=for-the-badge\&logo=css\&logoColor=white)" alt="CSS"/>
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 
 ### ⚡ State Management
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge\&logo=react\&logoColor=white)" alt="Zustand"/>
-\</p>
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
 
 ### 🐍 Backend — Planned
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)" alt="PostgreSQL"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### 🧠 AI / Machine Learning — Planned
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### ☁️ Deployment — Planned
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Vercel"/>
-&#x20; \<img src="[https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)" alt="Render"/>
-\</p>
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
 ## 🏗️ Project Architecture
 
-ShopVerse follows a modular React architecture that separates UI components, pages, product data, application state, and services.
+ShopVerse follows a modular React architecture that separates components, pages, product data, application state, and services.
 
 ```text
 ShopVerse/
 │
 ├── public/
-│   ├── favicon.svg
-│   └── icons.svg
 │
 ├── src/
 │   ├── assets/
@@ -192,42 +178,42 @@ ShopVerse/
 
 ## 🚀 Getting Started
 
-Want to explore ShopVerse locally? Follow these steps.
+Follow these steps to run ShopVerse on your local machine.
 
-### 1️⃣ Prerequisites
+### 1. Prerequisites
 
-Make sure you have installed:
+Install the following:
 
-- Node.js (LTS recommended)
+- [Node.js](https://nodejs.org/)
 - npm
-- Git
-- Visual Studio Code (recommended)
+- [Git](https://git-scm.com/)
+- [Visual Studio Code](https://code.visualstudio.com/) (recommended)
 
-### 2️⃣ Clone the Repository
+### 2. Clone the Repository
 
 ```bash
 git clone https://github.com/Sohammali02/ShopVerse.git
 ```
 
-### 3️⃣ Navigate to the Project
+### 3. Navigate to the Project
 
 ```bash
 cd ShopVerse
 ```
 
-### 4️⃣ Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 5️⃣ Start the Development Server
+### 5. Start the Development Server
 
 ```bash
 npm run dev
 ```
 
-### 6️⃣ Open in Browser
+### 6. Open in Browser
 
 Visit the local URL displayed in your terminal, usually:
 
@@ -245,27 +231,28 @@ One of the long-term goals of ShopVerse is to introduce intelligent shopping cap
 
 Our planned AI/ML ecosystem includes:
 
-| AI Feature                  | Purpose                           |
-| :-------------------------- | :-------------------------------- |
-| 🤖 AI Shopping Assistant    | Help users discover products      |
-| 🎯 Recommendation Engine    | Suggest relevant products         |
-| 🧩 User Preference Analysis | Understand shopping interests     |
-| 🔍 Smart Discovery          | Improve product exploration       |
-| 📊 Shopping Analytics       | Generate useful shopping insights |
+| AI Feature | Purpose |
+|---|---|
+| 🤖 AI Shopping Assistant | Help users discover products |
+| 🎯 Recommendation Engine | Suggest relevant products |
+| 🧩 User Preference Analysis | Understand shopping interests |
+| 🔍 Smart Discovery | Improve product exploration |
+| 📊 Shopping Analytics | Generate useful shopping insights |
 
-The goal is to move beyond traditional product listings and create a more intelligent shopping experience.
+Our vision is to move beyond traditional product listings and create a more intelligent shopping experience.
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ Development Roadmap
 
 Our development journey is divided into multiple milestones.
 
 - [x] GitHub repository setup
-- [x] Initial React + TypeScript project
+- [x] React + TypeScript project setup
 - [x] Initial frontend components
 - [x] Homepage and product sections
-- [x] Basic shopping pages and state management
+- [x] Basic shopping pages
+- [x] State management setup
 - [ ] Frontend refinement and responsive testing
 - [ ] Backend development with FastAPI
 - [ ] PostgreSQL database integration
@@ -309,11 +296,7 @@ git push origin feature/your-feature
 
 Building ShopVerse with a vision to explore the intersection of modern web development, artificial intelligence, and digital commerce.
 
-\<p>
-&#x20; \<a href="[https://github.com/Sohammali02](https://github.com/Sohammali02)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Sohammali02-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Sohammali02-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile"/>
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Sohammali02-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sohammali02)
 
 ---
 
@@ -323,15 +306,12 @@ If you find the ShopVerse concept interesting, consider giving this repository a
 
 Your support motivates further development!
 
-\<h2 align="center">🌌 SHOPVERSE\</h2>
+---
 
-\<h3 align="center">Explore Beyond Shopping.\</h3>
+# 🌌 SHOPVERSE
 
-\<p align="center">
-&#x20; \<i>One Marketplace. Endless Possibilities. Infinite Experiences.\</i>
-\</p>
+### Explore Beyond Shopping.
 
-\<p align="center">
-&#x20; Built with ❤️, creativity, and a vision for the future.
-\</p>
+*One Marketplace. Endless Possibilities. Infinite Experiences.*
 
+**Built with ❤️, creativity, and a vision for the future.**
